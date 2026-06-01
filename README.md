@@ -49,7 +49,7 @@ A key decision you'll make as an architect: **how many loops do you allow before
 
 ---
 
-## Chapter 2: Prompt Chaining — The Most Underrated Pattern
+## Chapter 2: Prompt Chaining | The Most Underrated Pattern
 
 ### What it is
 Instead of asking an LLM to do one huge complex thing in a single prompt, you break the task into smaller sequential steps. Output of step 1 becomes input to step 2. Output of step 2 becomes input to step 3.
